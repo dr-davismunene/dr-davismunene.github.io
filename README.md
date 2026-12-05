@@ -1,31 +1,21 @@
-# Dr. Davis Munene Portfolio
+# Dr. Davis Munene — Portfolio
 
-A static page. No build step. Open index.html in a browser to preview it.
+Source for **[dr-davismunene.github.io](https://dr-davismunene.github.io)**, the portfolio of Dr. Davis Munene, a PhD physicist and computational researcher. The site covers simulation, physics calibration and sim-to-real validation, numerical modelling in physics, mathematics, electrical and mechanical engineering, and AI training and expert evaluation.
 
-## Files
-- content.js: every word, project, skill, certification and date on the page. Edit this file.
-- index.html: layout and styling. You should not need to change it.
-- Dr_Davis_Munene_CV.pdf: the CV behind the Download CV buttons. Replace it with a newer file of the same name.
-- images/og.jpg: the 1200 x 630 preview shown when the link is pasted into LinkedIn or a form.
-- images/davis.jpg: passport-style portrait, 4:5 ratio (640 x 800). Replace it with another file of the same name and shape.
+Each project on the site links to its own repository, which has tested code, continuous integration and a tagged release.
 
-## Editing
-Open content.js. It is organised in sections:
-- profile: name, headline, target line, and the summary paragraphs
-- stats, researchFocus, targetRoles
-- projects: one entry per project. Each has title, area, period, role, summary, approach, outcomes and skills. Skill levels are Expert, Advanced or Working.
-- experience, skillGroups, certifications, education
-- contact: the GitHub row is hidden. To show it, add the row back in index.html.
-- Certification years are placeholders placed within the matching resume role. Correct them before you host.
+## Structure
 
-Keep each project's period and role matched to the job or degree it was done in.
-To add a project, copy an existing block inside the projects list and edit it.
-To remove one, delete its block.
+| File | Purpose |
+|---|---|
+| `index.html` | Page layout, styling and rendering |
+| `content.js` | All page content: profile, projects, experience, skills, certifications and contact details |
+| `images/projects/` | One computed figure per project |
+| `images/og.jpg` | Link-preview image (1200 × 630) |
+| `Dr_Davis_Munene_CV.pdf` | Curriculum vitae |
 
-## Put it online (Vercel, free)
-1. Go to https://vercel.com/new and sign in.
-2. Drag this folder onto the page, or import it from GitHub after you push it.
-3. Vercel detects a static site. Click Deploy.
-4. You get a link like https://your-name.vercel.app.
+The site is static HTML, CSS and JavaScript, with no build step, and is served by GitHub Pages. To update content, edit `content.js`.
 
-Netlify, GitHub Pages and Cloudflare Pages work the same way: upload the folder.
+## Contact
+
+davismunene02@gmail.com
