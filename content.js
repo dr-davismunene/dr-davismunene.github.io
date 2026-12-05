@@ -536,6 +536,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Surrogate Model for Expensive Simulations",
+      repo: "https://github.com/dr-davismunene/simulation-surrogate-model",
       image: "images/projects/surrogate-model.webp",
       caption: "Gaussian-process surrogate with its 95% band",
       area: "Software",
@@ -558,6 +559,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Reproducible HPC Job Templates with Pinned Environments",
+      repo: "https://github.com/dr-davismunene/hpc-job-templates",
       image: "images/projects/hpc-scaling.webp",
       caption: "Speed-up against cores for three parallel fractions (Amdahl's law)",
       area: "Software",
@@ -579,6 +581,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Anomaly Review in Station Time Series",
+      repo: "https://github.com/dr-davismunene/station-anomaly-detection",
       image: "images/projects/station-anomaly.webp",
       caption: "Spikes and a stuck sensor flagged in an hourly series",
       area: "Maths",
