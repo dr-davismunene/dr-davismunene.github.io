@@ -5,6 +5,7 @@
   Levels for skills: "Expert", "Advanced", "Working".
   Each project's "period" and "role" should match the job or degree it was done in.
   Add repo: "https://github.com/..." to a project to show a View code button.
+  Each project can have image: "images/projects/<name>.webp" and a short caption.
   Delete any item you do not want. Add new items by copying an existing one.
 */
 window.PORTFOLIO = {
@@ -133,6 +134,8 @@ window.PORTFOLIO = {
     /* ---------- From the resume ---------- */
     {
       title: "First-Principles Study of Lead-Free Halide Perovskites",
+      image: "images/projects/perovskite.webp",
+      caption: "Band structure along Γ–X–M–R with a direct gap at R",
       repo: "https://github.com/dr-davismunene/perovskite-dft-workflow",
       area: "Physics",
       period: "2021 to 2025",
@@ -160,6 +163,8 @@ window.PORTFOLIO = {
     },
     {
       title: "Automated Python-Based Physics Assessment and Testing Framework",
+      image: "images/projects/assessment-grader.webp",
+      caption: "Energy-drift test: explicit Euler fails, velocity Verlet passes",
       repo: "https://github.com/dr-davismunene/physics-assessment-grader",
       area: "Software",
       period: "Sep 2025 to present",
@@ -184,6 +189,8 @@ window.PORTFOLIO = {
     },
     {
       title: "Electronic and Optical Properties of Doped TiO₂ Using DFT+U",
+      image: "images/projects/tio2-dftu.webp",
+      caption: "Density of states as the Hubbard U opens the gap",
       repo: "https://github.com/dr-davismunene/tio2-dftu-workflow",
       area: "Physics",
       period: "2018 to 2020",
@@ -205,6 +212,8 @@ window.PORTFOLIO = {
     },
     {
       title: "Climate Data Analysis and Weather Forecast Validation",
+      image: "images/projects/forecast-verification.webp",
+      caption: "Observed and forecast temperatures with a 30-day running bias",
       repo: "https://github.com/dr-davismunene/forecast-verification",
       area: "Maths",
       period: "Aug 2017 to Dec 2017",
@@ -227,6 +236,8 @@ window.PORTFOLIO = {
     },
     {
       title: "Numerical Modelling of Heat Conduction in Building Materials",
+      image: "images/projects/heat-conduction.webp",
+      caption: "Transient temperature profiles through a three-layer wall",
       repo: "https://github.com/dr-davismunene/heat-conduction-fd",
       area: "Mechanical",
       period: "2013 to 2017",
@@ -251,6 +262,8 @@ window.PORTFOLIO = {
     /* Physics, placed in the doctoral research period */
     {
       title: "Sim-to-Real Calibration of a Molecular Dynamics Force Field",
+      image: "images/projects/forcefield-calibration.webp",
+      caption: "Morse potential fitted to DFT reference energies",
       repo: "https://github.com/dr-davismunene/forcefield-calibration",
       area: "Physics",
       period: "2021 to 2025",
@@ -273,6 +286,8 @@ window.PORTFOLIO = {
     },
     {
       title: "Convergence Protocol for Plane-Wave DFT Calculations",
+      image: "images/projects/dft-convergence.webp",
+      caption: "Energy error against cutoff and k-mesh, with a 1 meV tolerance",
       repo: "https://github.com/dr-davismunene/dft-convergence-protocol",
       area: "Physics",
       period: "2021 to 2025",
@@ -294,6 +309,8 @@ window.PORTFOLIO = {
     },
     {
       title: "Phonon Analysis Workflow for Perovskite Structures",
+      image: "images/projects/phonons.webp",
+      caption: "Acoustic and optical branches of a diatomic chain, with the band gap",
       repo: "https://github.com/dr-davismunene/phonon-stability-check",
       area: "Physics",
       period: "2021 to 2025",
@@ -315,6 +332,8 @@ window.PORTFOLIO = {
     },
     {
       title: "Thermal Conductivity from Equilibrium Simulations",
+      image: "images/projects/green-kubo.webp",
+      caption: "Heat-current autocorrelation and its running Green–Kubo integral",
       repo: "https://github.com/dr-davismunene/green-kubo-thermal-conductivity",
       area: "Physics",
       period: "2021 to 2025",
@@ -337,6 +356,8 @@ window.PORTFOLIO = {
     /* Electrical, placed in the part-time lecturer period */
     {
       title: "Electromagnetic Field Solver for a Parallel-Plate Capacitor",
+      image: "images/projects/capacitor-field.webp",
+      caption: "Potential and field lines, including fringing at the plate edges",
       repo: "https://github.com/dr-davismunene/capacitor-field-solver",
       area: "Electrical",
       period: "Sep 2023 to Aug 2025",
@@ -357,6 +378,8 @@ window.PORTFOLIO = {
     },
     {
       title: "Waveguide Mode Calculations for Waves and Optics",
+      image: "images/projects/waveguide-modes.webp",
+      caption: "Transverse field magnitude of four rectangular-waveguide modes",
       repo: "https://github.com/dr-davismunene/waveguide-modes",
       area: "Electrical",
       period: "Sep 2023 to Aug 2025",
@@ -377,6 +400,8 @@ window.PORTFOLIO = {
     },
     {
       title: "Signal Filter Design and Frequency Response Analysis",
+      image: "images/projects/filter-design.webp",
+      caption: "Butterworth magnitude response for orders 1 to 8",
       repo: "https://github.com/dr-davismunene/signal-filter-design",
       area: "Electrical",
       period: "Sep 2023 to Aug 2025",
@@ -397,6 +422,8 @@ window.PORTFOLIO = {
     },
     {
       title: "Nonlinear Fitting of Device Characteristic Curves",
+      image: "images/projects/iv-curve-fitting.webp",
+      caption: "Diode I–V fit with series resistance against the ideal-diode curve",
       repo: "https://github.com/dr-davismunene/iv-curve-fitting",
       area: "Electrical",
       period: "Jan 2021 to Aug 2025",
@@ -419,6 +446,8 @@ window.PORTFOLIO = {
     /* Mechanical, placed in the teaching and research periods */
     {
       title: "Thermal Measurement Uncertainty Budget",
+      image: "images/projects/uncertainty-budget.webp",
+      caption: "Uncertainty contributions and the combined standard uncertainty",
       repo: "https://github.com/dr-davismunene/measurement-uncertainty-toolkit",
       area: "Mechanical",
       period: "Jan 2020 to Aug 2023",
@@ -439,6 +468,8 @@ window.PORTFOLIO = {
     },
     {
       title: "Vibration Analysis of a Simple Beam Structure",
+      image: "images/projects/beam-vibration.webp",
+      caption: "First four mode shapes of a cantilever beam",
       repo: "https://github.com/dr-davismunene/beam-vibration-modes",
       area: "Mechanical",
       period: "Sep 2023 to Aug 2025",
@@ -458,6 +489,8 @@ window.PORTFOLIO = {
     },
     {
       title: "Thermal Management Study for a Ventilated Enclosure",
+      image: "images/projects/enclosure-thermal.webp",
+      caption: "Steady temperature field around two heat sources",
       repo: "https://github.com/dr-davismunene/enclosure-thermal-model",
       area: "Mechanical",
       period: "Jan 2021 to Aug 2025",
@@ -480,6 +513,8 @@ window.PORTFOLIO = {
     /* Software and AI, placed in the lecturer and research periods */
     {
       title: "Continuous Integration Pipeline for Computational Assessments",
+      image: "images/projects/ci-pipeline.webp",
+      caption: "Illustrative job matrix: lint, three Python versions and Docker",
       repo: "https://github.com/dr-davismunene/physics-assessment-grader",
       area: "Software",
       period: "Sep 2025 to present",
@@ -501,6 +536,8 @@ window.PORTFOLIO = {
     },
     {
       title: "Surrogate Model for Expensive Simulations",
+      image: "images/projects/surrogate-model.webp",
+      caption: "Gaussian-process surrogate with its 95% band",
       area: "Software",
       period: "Jan 2021 to Aug 2025",
       role: "Graduate Research Assistant, University of Nairobi",
@@ -521,6 +558,8 @@ window.PORTFOLIO = {
     },
     {
       title: "Reproducible HPC Job Templates with Pinned Environments",
+      image: "images/projects/hpc-scaling.webp",
+      caption: "Speed-up against cores for three parallel fractions (Amdahl's law)",
       area: "Software",
       period: "Jan 2021 to Aug 2025",
       role: "Graduate Research Assistant, University of Nairobi",
@@ -540,6 +579,8 @@ window.PORTFOLIO = {
     },
     {
       title: "Anomaly Review in Station Time Series",
+      image: "images/projects/station-anomaly.webp",
+      caption: "Spikes and a stuck sensor flagged in an hourly series",
       area: "Maths",
       period: "Aug 2017 to Dec 2017",
       role: "Graduate Intern, Kenya Meteorological Department",
