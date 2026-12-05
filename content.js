@@ -60,7 +60,7 @@ window.PORTFOLIO = {
       { icon: "book", title: "Expert problem writing", text: "Write original multi-step problems in physics and mathematics, each with stated assumptions, a full LaTeX reference solution and a point-by-point rubric.", evidence: "Lecturer in Physics, Kenyatta University; Part-time Lecturer, Technical University of Kenya." },
       { icon: "check", title: "Rubric-based grading at scale", text: "Graded 1,500+ scripts and lab reports to a common rubric, with written feedback on derivations, units and uncertainty, and ran calibration meetings so markers agreed.", evidence: "Graduate Teaching Assistant, University of Nairobi." },
       { icon: "target", title: "Answer verification and adjudication", text: "Moderate exams for correctness, ambiguity and solvability, adjudicate disputed marks between examiners, and check each question for dimensional consistency, realistic values and limiting cases.", evidence: "Departmental moderation at Kenyatta University and the Technical University of Kenya." },
-      { icon: "code", title: "Code evaluation and test design", text: "Build pytest suites that grade Python solutions on physical observables, with tolerances for numerical noise and checks that fail hard-coded answers. Review lab-mates' code and manuscripts.", evidence: "Automated physics assessment framework; graduate research group code review." }
+      { icon: "code", title: "Code evaluation and test design", text: "Build pytest suites that grade Python solutions on physical observables, with tolerances for numerical noise and checks that fail hard-coded answers. Review lab-mates' code and manuscripts.", evidence: "Automated physics assessment framework; public AI evaluation samples repository; graduate research group code review." }
     ],
     /* Evaluation domains, grouped by discipline. Remove any you would not evaluate at expert level. */
     domains: [
@@ -131,6 +131,33 @@ window.PORTFOLIO = {
   ],
 
   projects: [
+    {
+      title: "AI Evaluation Samples: Expert Problems, Rubrics and Graded Model Answers",
+      image: "images/projects/ai-evaluation.webp",
+      caption: "Rubric scores given to ten flawed answers, and the error types found",
+      repo: "https://github.com/dr-davismunene/ai-evaluation-samples",
+      area: "AI",
+      period: "2026",
+      role: "AI training and expert evaluation",
+      summary: "Ten original problems in mechanics, quantum and statistical physics, electromagnetism, optics, thermodynamics, differential equations, probability, circuits and beam mechanics. Each has a verified LaTeX reference solution, a ten-point rubric, a flawed model answer and a graded evaluation of it.",
+      approach: [
+        "Wrote each problem with all data and assumptions stated, then derived and cross-checked the reference answer by an independent route.",
+        "Built ten-point rubrics that weight the decisive step and reserve a point for a sanity check.",
+        "Graded realistic flawed answers, tagging each error (sign, units, wrong model, missed phase shift, base-rate neglect, answers that only look right) with corrective feedback.",
+        "Recomputed every reference answer in Python, with tests that check answers, rubric totals and structure on each commit."
+      ],
+      outcomes: [
+        "A public, tested set of evaluation samples that shows problem writing, rubric design and answer adjudication end to end.",
+        "All solutions typeset in a single reference PDF."
+      ],
+      skills: [
+        { name: "AI model evaluation", level: "Expert" },
+        { name: "Rubric design", level: "Expert" },
+        { name: "Expert problem writing", level: "Expert" },
+        { name: "LaTeX", level: "Expert" },
+        { name: "Pytest", level: "Advanced" }
+      ]
+    },
     /* ---------- From the resume ---------- */
     {
       title: "First-Principles Study of Lead-Free Halide Perovskites",
