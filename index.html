@@ -622,7 +622,10 @@ html.js .reveal.in { opacity: 1; transform: none; }
         '<p class="block-title">' + ic('trend') + 'Outcomes</p>' + list(pr.outcomes) +
         '<p class="block-title">' + ic('spark') + 'Skills and level</p><div class="chips">' + pr.skills.map(chip).join('') + '</div>' +
       '</details>' +
-      (pr.repo ? '<div class="p-foot"><a class="btn repo-btn" href="' + esc(pr.repo) + '" rel="noopener">' + ic('github') + 'View code and tests</a></div>' : '') +
+      ((pr.repo || pr.paper) ? '<div class="p-foot">' +
+        (pr.repo ? '<a class="btn repo-btn" href="' + esc(pr.repo) + '" rel="noopener">' + ic('github') + 'View code and tests</a>' : '') +
+        (pr.paper ? '<a class="btn repo-btn" href="' + esc(pr.paper) + '" rel="noopener">' + ic('book') + 'Read the paper</a>' : '') +
+        '</div>' : '') +
       '</div></article>';
   }).join('');
 
