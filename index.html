@@ -4,6 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Dr. Davis Munene: PhD physicist and computational researcher. Simulation, calibration, numerical methods and scientific software in physics, mathematics, electrical and mechanical engineering.">
+<link rel="canonical" href="https://dr-davismunene.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Dr. Davis Munene">
+<meta property="og:title" content="Dr. Davis Munene, PhD Physicist and Computational Researcher">
+<meta property="og:description" content="Simulation, physics calibration and sim-to-real validation. Physics, mathematics, electrical and mechanical modelling, and AI training and expert evaluation.">
+<meta property="og:url" content="https://dr-davismunene.github.io/">
+<meta property="og:image" content="https://dr-davismunene.github.io/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dr. Davis Munene, PhD Physicist and Computational Researcher">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dr. Davis Munene, PhD Physicist and Computational Researcher">
+<meta name="twitter:description" content="Simulation, physics calibration and sim-to-real validation. Physics, mathematics, electrical and mechanical modelling, and AI training and expert evaluation.">
+<meta name="twitter:image" content="https://dr-davismunene.github.io/images/og.jpg">
+<link rel="icon" href="images/davis.jpg">
 <title>Dr. Davis Munene, Physicist and Simulation Specialist</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -289,6 +304,7 @@ html.js .card.reveal.in:hover { transform: translateY(-3px); }
     <a class="name" href="#top">Dr. Davis Munene</a>
     <ul>
       <li><a href="#focus">Research</a></li>
+      <li><a href="#ai-evaluation">AI evaluation</a></li>
       <li><a href="#roles">Roles</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#experience">Experience</a></li>
@@ -311,6 +327,7 @@ html.js .card.reveal.in:hover { transform: translateY(-3px); }
       <div id="p-summary"></div>
       <div class="actions">
         <a class="btn primary" href="#projects"><span data-i="layers"></span>See projects</a>
+        <a class="btn ghost" id="cv-btn" href="Dr_Davis_Munene_CV.pdf" target="_blank" rel="noopener"><span data-i="download"></span>Download CV</a>
         <a class="btn ghost" href="#contact"><span data-i="mail"></span>Get in touch</a>
       </div>
     </div>
@@ -329,9 +346,17 @@ html.js .card.reveal.in:hover { transform: translateY(-3px); }
   <div class="grid2" id="focus-grid"></div>
 </section>
 
+<section id="ai-evaluation" aria-labelledby="ai-title">
+  <div class="sec-head"><div class="chip-icon" data-i="ai"></div><div><p class="eyebrow">AI training</p><h2 id="ai-title">AI Training and Expert Evaluation</h2></div></div>
+  <p class="lead" id="ai-intro"></p>
+  <div class="grid2" id="ai-grid"></div>
+  <p class="subhead" style="margin-top:40px;">Evaluation domains</p>
+  <div class="grid3" id="ai-domains"></div>
+</section>
+
 <section id="roles" aria-labelledby="roles-title">
   <div class="sec-head"><div class="chip-icon" data-i="target"></div><div><p class="eyebrow">Career direction</p><h2 id="roles-title">Target roles</h2></div></div>
-  <p class="lead">Eight roles across physics, mathematics, electrical and mechanical engineering, and scientific software. Each one is supported by work listed on this page.</p>
+  <p class="lead">Nine roles across physics, mathematics, electrical and mechanical engineering, scientific software, and AI training and evaluation. Each one is supported by work listed on this page.</p>
   <div class="grid4" id="roles-grid"></div>
 </section>
 
@@ -381,6 +406,7 @@ html.js .card.reveal.in:hover { transform: translateY(-3px); }
       <div class="actions">
         <a class="btn primary" id="c-mail" href="#"><span data-i="mail"></span>Email me</a>
         <a class="btn ghost" id="c-li" href="#" rel="noopener"><span data-i="linkedin"></span>LinkedIn</a>
+        <a class="btn ghost" href="Dr_Davis_Munene_CV.pdf" target="_blank" rel="noopener"><span data-i="download"></span>Download CV</a>
       </div>
     </div>
     <ul class="contact-list" id="c-list"></ul>
@@ -425,13 +451,15 @@ html.js .card.reveal.in:hover { transform: translateY(-3px); }
     arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
     book: '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/>',
     beaker: '<path d="M9 3h6M10 3v6l-4.5 7.5A2 2 0 0 0 7.2 20h9.6a2 2 0 0 0 1.7-3.5L14 9V3"/>',
-    arrowUp: '<path d="M12 19V5M5 12l7-7 7 7"/>'
+    arrowUp: '<path d="M12 19V5M5 12l7-7 7 7"/>',
+    download: '<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>',
+    ai: '<rect x="6" y="6" width="12" height="12" rx="2.5"/><path d="M10 10h4v4h-4zM9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/>'
   };
   function ic(name) {
     var p = PATHS[name] || PATHS.spark;
     return '<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + p + '</svg>';
   }
-  var AREA_ICON = { Physics: 'atom', Maths: 'maths', Mathematics: 'maths', Electrical: 'bolt', Mechanical: 'gear', Software: 'code' };
+  var AREA_ICON = { AI: 'ai', Physics: 'atom', Maths: 'maths', Mathematics: 'maths', Electrical: 'bolt', Mechanical: 'gear', Software: 'code' };
   function areaIcon(a) { return AREA_ICON[a] || 'spark'; }
 
   function esc(s) {
@@ -471,6 +499,22 @@ html.js .card.reveal.in:hover { transform: translateY(-3px); }
       '<h3>' + esc(f.title) + '</h3><p class="focus-text" style="margin-top:8px;">' + esc(f.text) +
       '</p><p class="evidence"><strong>Evidence:</strong> ' + esc(f.evidence) + '</p></article>';
   }).join('');
+
+  // AI training and evaluation
+  if (D.aiEvaluation) {
+    document.getElementById('ai-intro').textContent = D.aiEvaluation.intro;
+    document.getElementById('ai-grid').innerHTML = D.aiEvaluation.items.map(function (x) {
+      return '<article class="card reveal"><div class="card-head"><div class="chip-icon">' + ic(x.icon) + '</div></div>' +
+        '<h3>' + esc(x.title) + '</h3><p class="focus-text" style="margin-top:8px;">' + esc(x.text) +
+        '</p><p class="evidence"><strong>Evidence:</strong> ' + esc(x.evidence) + '</p></article>';
+    }).join('');
+    document.getElementById('ai-domains').innerHTML = D.aiEvaluation.domains.map(function (g) {
+      return '<div class="card reveal"><div class="card-head"><div class="chip-icon">' + ic(g.icon) + '</div></div>' +
+        '<h3 style="margin-bottom:14px;">' + esc(g.group) + '</h3><div class="chips">' +
+        g.items.map(function (d) { return '<span class="chip">' + esc(d) + '</span>'; }).join('') + '</div></div>';
+    }).join('');
+  }
+  if (p.cv) document.querySelectorAll('a[href="Dr_Davis_Munene_CV.pdf"]').forEach(function (a) { a.setAttribute('href', p.cv); });
 
   // Target roles
   document.getElementById('roles-grid').innerHTML = D.targetRoles.map(function (r) {

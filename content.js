@@ -13,6 +13,7 @@ window.PORTFOLIO = {
     headline: "PhD Physicist and Computational Researcher",
     target: "Simulation Engineer, Physics Calibration and Sim-to-Real Validation",
     image: "images/davis.jpg",
+    cv: "Dr_Davis_Munene_CV.pdf",
     imageAlt: "Portrait of Dr. Davis Munene in a navy suit in front of a bookshelf",
     summary: [
       "I am a physicist working where first-principles simulation, numerical mathematics and scientific software meet. My doctoral work on lead-free halide perovskites combined density functional theory and molecular dynamics with systematic convergence testing and uncertainty quantification, so every reported value carries an explicit error budget.",
@@ -25,7 +26,7 @@ window.PORTFOLIO = {
     { value: "9+", label: "years in computational and scientific work" },
     { value: "300", label: "undergraduates taught each year" },
     { value: "1,500+", label: "scripts and lab reports marked" },
-    { value: "39", label: "journal manuscripts" }
+    { value: "3", label: "journal manuscripts, methods and results" }
   ],
 
   researchFocus: [
@@ -51,7 +52,32 @@ window.PORTFOLIO = {
     }
   ],
 
+  aiEvaluation: {
+    intro: "Much of my teaching work is the same work AI training and evaluation teams need: writing hard problems with verified solutions, judging answers against rubrics, and catching answers that only look correct.",
+    items: [
+      { icon: "book", title: "Expert problem writing", text: "Write original multi-step problems in physics and mathematics, each with stated assumptions, a full LaTeX reference solution and a point-by-point rubric.", evidence: "Lecturer in Physics, Kenyatta University; Part-time Lecturer, Technical University of Kenya." },
+      { icon: "check", title: "Rubric-based grading at scale", text: "Graded 1,500+ scripts and lab reports to a common rubric, with written feedback on derivations, units and uncertainty, and ran calibration meetings so markers agreed.", evidence: "Graduate Teaching Assistant, University of Nairobi." },
+      { icon: "target", title: "Answer verification and adjudication", text: "Moderate exams for correctness, ambiguity and solvability, adjudicate disputed marks between examiners, and check each question for dimensional consistency, realistic values and limiting cases.", evidence: "Departmental moderation at Kenyatta University and the Technical University of Kenya." },
+      { icon: "code", title: "Code evaluation and test design", text: "Build pytest suites that grade Python solutions on physical observables, with tolerances for numerical noise and checks that fail hard-coded answers. Review lab-mates' code and manuscripts.", evidence: "Automated physics assessment framework; graduate research group code review." }
+    ],
+    /* Evaluation domains, grouped by discipline. Remove any you would not evaluate at expert level. */
+    domains: [
+      { group: "Physics", icon: "atom", items: ["Classical mechanics", "Quantum mechanics", "Statistical mechanics", "Thermodynamics", "Electromagnetism", "Waves and optics", "Quantum optics", "Atomic physics", "Condensed matter and solid-state physics", "Computational physics", "Experimental physics and uncertainty"] },
+      { group: "Mathematics", icon: "maths", items: ["Calculus and real analysis", "Linear algebra", "Ordinary and partial differential equations", "Mathematical methods for physics", "Numerical analysis", "Probability and statistics", "Statistical inference and hypothesis testing", "Mathematical modelling", "Optimisation and curve fitting"] },
+      { group: "Electrical engineering", icon: "bolt", items: ["Circuit analysis", "Electromagnetic fields and waves", "Signals and systems", "Filter design and frequency response", "Electrical measurement and instrumentation", "Semiconductor and device physics", "Photovoltaics and energy materials"] },
+      { group: "Mechanical engineering", icon: "gear", items: ["Engineering mechanics (statics and dynamics)", "Engineering thermodynamics", "Heat transfer", "Vibrations and modal analysis", "Materials science and properties", "Fluid mechanics fundamentals", "Numerical simulation and finite-difference methods"] },
+      { group: "Software engineering", icon: "code", items: ["Python and scientific Python", "Code review and debugging", "Unit and numerical testing (Pytest)", "Algorithms and numerical code", "Containers and reproducible environments (Docker)", "Version control and CI (Git, GitHub Actions)", "Linux, shell scripting and HPC (SLURM)", "C/C++, Fortran and Julia"] },
+      { group: "Related disciplines", icon: "flask", items: ["Materials science and computational chemistry", "Data science and data analysis", "Climate and atmospheric data analysis", "Renewable energy and photovoltaics", "Scientific writing and LaTeX", "STEM education and assessment design"] }
+    ]
+  },
+
   targetRoles: [
+    {
+      title: "AI Trainer and Expert Evaluator, Physics and Mathematics",
+      area: "AI",
+      points: ["Write and verify expert-level problems and solutions", "Evaluate model answers against detailed rubrics", "Review generated code for correctness and numerical soundness"],
+      evidence: "Exam writing, moderation and adjudication; 1,500+ scripts graded to rubric; pytest grading framework."
+    },
     {
       title: "Simulation Engineer, Physics Calibration and Sim-to-Real Validation",
       area: "Physics",

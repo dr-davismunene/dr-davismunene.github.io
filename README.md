@@ -5,6 +5,8 @@ A static page. No build step. Open index.html in a browser to preview it.
 ## Files
 - content.js: every word, project, skill, certification and date on the page. Edit this file.
 - index.html: layout and styling. You should not need to change it.
+- Dr_Davis_Munene_CV.pdf: the CV behind the Download CV buttons. Replace it with a newer file of the same name.
+- images/og.jpg: the 1200 x 630 preview shown when the link is pasted into LinkedIn or a form.
 - images/davis.jpg: passport-style portrait, 4:5 ratio (640 x 800). Replace it with another file of the same name and shape.
 
 ## Editing
