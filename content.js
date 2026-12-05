@@ -773,7 +773,7 @@ window.PORTFOLIO = {
   ],
 
   certifications: {
-    /* Years are placeholders placed within the matching resume role. Correct them before hosting. */
+    /* Newest first. */
     earned: [
       { year: "2025", name: "Introduction to Containers with Docker, Kubernetes and OpenShift", issuer: "IBM, via Coursera" },
       { year: "2025", name: "Google Cloud Professional Data Engineer", issuer: "Google Cloud" },
