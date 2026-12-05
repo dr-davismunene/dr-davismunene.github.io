@@ -133,6 +133,7 @@ window.PORTFOLIO = {
     /* ---------- From the resume ---------- */
     {
       title: "First-Principles Study of Lead-Free Halide Perovskites",
+      repo: "https://github.com/dr-davismunene/perovskite-dft-workflow",
       area: "Physics",
       period: "2021 to 2025",
       role: "Doctoral research, University of Nairobi",
@@ -183,6 +184,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Electronic and Optical Properties of Doped TiO₂ Using DFT+U",
+      repo: "https://github.com/dr-davismunene/tio2-dftu-workflow",
       area: "Physics",
       period: "2018 to 2020",
       role: "MSc in Physics (Condensed Matter), University of Nairobi",
@@ -203,6 +205,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Climate Data Analysis and Weather Forecast Validation",
+      repo: "https://github.com/dr-davismunene/forecast-verification",
       area: "Maths",
       period: "Aug 2017 to Dec 2017",
       role: "Graduate Intern, Kenya Meteorological Department",
@@ -248,6 +251,7 @@ window.PORTFOLIO = {
     /* Physics, placed in the doctoral research period */
     {
       title: "Sim-to-Real Calibration of a Molecular Dynamics Force Field",
+      repo: "https://github.com/dr-davismunene/forcefield-calibration",
       area: "Physics",
       period: "2021 to 2025",
       role: "Doctoral research, University of Nairobi",
@@ -269,6 +273,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Convergence Protocol for Plane-Wave DFT Calculations",
+      repo: "https://github.com/dr-davismunene/dft-convergence-protocol",
       area: "Physics",
       period: "2021 to 2025",
       role: "Doctoral research, University of Nairobi",
@@ -289,6 +294,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Phonon Analysis Workflow for Perovskite Structures",
+      repo: "https://github.com/dr-davismunene/phonon-stability-check",
       area: "Physics",
       period: "2021 to 2025",
       role: "Doctoral research, University of Nairobi",
@@ -309,6 +315,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Thermal Conductivity from Equilibrium Simulations",
+      repo: "https://github.com/dr-davismunene/green-kubo-thermal-conductivity",
       area: "Physics",
       period: "2021 to 2025",
       role: "Doctoral research, University of Nairobi",
@@ -350,6 +357,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Waveguide Mode Calculations for Waves and Optics",
+      repo: "https://github.com/dr-davismunene/waveguide-modes",
       area: "Electrical",
       period: "Sep 2023 to Aug 2025",
       role: "Part-time Lecturer, Technical University of Kenya",
@@ -389,6 +397,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Nonlinear Fitting of Device Characteristic Curves",
+      repo: "https://github.com/dr-davismunene/iv-curve-fitting",
       area: "Electrical",
       period: "Jan 2021 to Aug 2025",
       role: "Graduate Research Assistant, University of Nairobi",
@@ -449,6 +458,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Thermal Management Study for a Ventilated Enclosure",
+      repo: "https://github.com/dr-davismunene/enclosure-thermal-model",
       area: "Mechanical",
       period: "Jan 2021 to Aug 2025",
       role: "Graduate Research Assistant, University of Nairobi",
@@ -470,6 +480,7 @@ window.PORTFOLIO = {
     /* Software and AI, placed in the lecturer and research periods */
     {
       title: "Continuous Integration Pipeline for Computational Assessments",
+      repo: "https://github.com/dr-davismunene/physics-assessment-grader",
       area: "Software",
       period: "Sep 2025 to present",
       role: "Lecturer in Physics, Kenyatta University",
