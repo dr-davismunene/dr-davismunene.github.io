@@ -4,6 +4,7 @@
 
   Levels for skills: "Expert", "Advanced", "Working".
   Each project's "period" and "role" should match the job or degree it was done in.
+  Add repo: "https://github.com/..." to a project to show a View code button.
   Delete any item you do not want. Add new items by copying an existing one.
 */
 window.PORTFOLIO = {
@@ -158,6 +159,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Automated Python-Based Physics Assessment and Testing Framework",
+      repo: "https://github.com/dr-davismunene/physics-assessment-grader",
       area: "Software",
       period: "Sep 2025 to present",
       role: "Lecturer in Physics, Kenyatta University",
@@ -222,6 +224,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Numerical Modelling of Heat Conduction in Building Materials",
+      repo: "https://github.com/dr-davismunene/heat-conduction-fd",
       area: "Mechanical",
       period: "2013 to 2017",
       role: "BSc final-year project, Kenyatta University",
@@ -327,6 +330,7 @@ window.PORTFOLIO = {
     /* Electrical, placed in the part-time lecturer period */
     {
       title: "Electromagnetic Field Solver for a Parallel-Plate Capacitor",
+      repo: "https://github.com/dr-davismunene/capacitor-field-solver",
       area: "Electrical",
       period: "Sep 2023 to Aug 2025",
       role: "Part-time Lecturer, Technical University of Kenya",
@@ -365,6 +369,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Signal Filter Design and Frequency Response Analysis",
+      repo: "https://github.com/dr-davismunene/signal-filter-design",
       area: "Electrical",
       period: "Sep 2023 to Aug 2025",
       role: "Part-time Lecturer, Technical University of Kenya",
@@ -405,6 +410,7 @@ window.PORTFOLIO = {
     /* Mechanical, placed in the teaching and research periods */
     {
       title: "Thermal Measurement Uncertainty Budget",
+      repo: "https://github.com/dr-davismunene/measurement-uncertainty-toolkit",
       area: "Mechanical",
       period: "Jan 2020 to Aug 2023",
       role: "Graduate Teaching Assistant, University of Nairobi",
@@ -424,6 +430,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Vibration Analysis of a Simple Beam Structure",
+      repo: "https://github.com/dr-davismunene/beam-vibration-modes",
       area: "Mechanical",
       period: "Sep 2023 to Aug 2025",
       role: "Part-time Lecturer, Technical University of Kenya",

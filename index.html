@@ -180,6 +180,7 @@ h3 { font-size: 18px; }
 .project li + li { margin-top: 6px; }
 .project li::before { content: ""; position: absolute; left: 0; top: .5em; width: 10px; height: 10px; background: no-repeat center / 10px url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232f5fb3' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='m5 12.5 4.5 4.5L19 7.5'/></svg>"); }
 .project .chips { margin-top: 2px; }
+.repo-btn { margin-top: 18px; padding: 8px 14px; font-size: 14px; }
 
 /* Experience highlights */
 .xp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 0 0 44px; }
@@ -541,6 +542,7 @@ html.js .card.reveal.in:hover { transform: translateY(-3px); }
       '<p class="block-title">' + ic('check') + 'Approach</p><ul>' + pr.approach.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' +
       '<p class="block-title">' + ic('trend') + 'Outcomes</p><ul>' + pr.outcomes.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' +
       '<p class="block-title">' + ic('spark') + 'Skills and level</p><div class="chips">' + pr.skills.map(chip).join('') + '</div>' +
+      (pr.repo ? '<a class="btn ghost repo-btn" href="' + esc(pr.repo) + '" rel="noopener">' + ic('github') + 'View code and tests</a>' : '') +
       '</article>';
   }).join('');
 
