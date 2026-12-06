@@ -190,6 +190,32 @@ window.PORTFOLIO = {
       ]
     },
     {
+      title: "Cluster Models of Halide Perovskites and Doped TiO₂ with Gaussian",
+      image: "images/projects/gaussian-clusters.webp",
+      caption: "Schematic of an octahedral metal-halide cluster and the Gaussian workflow",
+      area: "Physics",
+      period: "2021 to 2025",
+      role: "Doctoral research, University of Nairobi",
+      summary: "Molecular cluster calculations in Gaussian were the main method of one chapter of my doctoral thesis. They gave molecular-level electronic and optical properties to set beside the periodic plane-wave DFT used in the rest of the work.",
+      approach: [
+        "Built finite cluster models of metal-halide perovskite units and of pristine and doped TiO₂.",
+        "Used effective-core-potential basis sets (LANL2DZ and the def2 family) for heavy atoms such as Sn, Pb, I and Ti, and Pople basis sets (6-31G(d) and the 6-311G family) for light atoms.",
+        "Ran geometry optimisations followed by frequency calculations, accepting a structure only when no imaginary frequencies remained.",
+        "Computed frontier orbitals and HOMO–LUMO gaps, TD-DFT absorption spectra, and binding and adsorption energies of dopants and adsorbates."
+      ],
+      outcomes: [
+        "Formed the main method of one thesis chapter.",
+        "Linked cluster-level electronic and optical properties to the periodic DFT results of the thesis."
+      ],
+      skills: [
+        { name: "Gaussian", level: "Advanced" },
+        { name: "TD-DFT", level: "Advanced" },
+        { name: "Effective core potentials", level: "Advanced" },
+        { name: "Vibrational analysis", level: "Advanced" },
+        { name: "Electronic structure analysis", level: "Advanced" }
+      ]
+    },
+    {
       title: "Automated Python-Based Physics Assessment and Testing Framework",
       image: "images/projects/assessment-grader.webp",
       caption: "Energy-drift test: explicit Euler fails, velocity Verlet passes",
