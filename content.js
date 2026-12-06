@@ -545,6 +545,33 @@ window.PORTFOLIO = {
       ]
     },
     {
+      title: "Conjugate Heat Transfer Simulation of a PCB in a Forced-Convection Enclosure",
+      image: "images/projects/pcb-cht-enclosure.webp",
+      caption: "Schematic of the PCB-in-enclosure model and the CHT workflow",
+      area: "Mechanical",
+      period: "2022",
+      role: "Collaboration project",
+      summary: "A conjugate heat transfer (CHT) simulation of a PCB inside an enclosure with forced convection, capturing natural and forced convection together with radiation, so that thermal behaviour was evaluated at enclosure level rather than at board level alone.",
+      approach: [
+        "Built the enclosure-plus-PCB CHT model in Siemens Simcenter Flotherm, set up the airflow and radiation boundary conditions, and ran the conjugate heat transfer solve.",
+        "Repeated the model with OpenFOAM and Gmsh as an open-source route for meshing and CHT solving, to cross-check the commercial results.",
+        "Automated boundary-condition sweeps in Python to explore systematically how convection and radiation settings affected the results, and post-processed the airflow and temperature fields.",
+        "Validated the simulation against analytical convection correlations and reference data from component datasheets."
+      ],
+      outcomes: [
+        "Delivered airflow and temperature field plots and a thermal margin evaluation.",
+        "Confirmed through the validation that the boundary conditions and the model were physically sound."
+      ],
+      skills: [
+        { name: "Simcenter Flotherm", level: "Advanced" },
+        { name: "Conjugate heat transfer", level: "Advanced" },
+        { name: "OpenFOAM", level: "Intermediate" },
+        { name: "Gmsh", level: "Intermediate" },
+        { name: "Electronics cooling", level: "Advanced" },
+        { name: "Python automation", level: "Expert" }
+      ]
+    },
+    {
       title: "Thermal Management Study for a Ventilated Enclosure",
       image: "images/projects/enclosure-thermal.webp",
       caption: "Steady temperature field around two heat sources",
