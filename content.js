@@ -194,21 +194,22 @@ window.PORTFOLIO = {
       image: "images/projects/gaussian-clusters.webp",
       caption: "Schematic of an octahedral metal-halide cluster and the Gaussian workflow",
       area: "Physics",
-      period: "2021 to 2025",
-      role: "Doctoral research, University of Nairobi",
-      summary: "Molecular cluster calculations in Gaussian were the main method of one chapter of my doctoral thesis. They gave molecular-level electronic and optical properties to set beside the periodic plane-wave DFT used in the rest of the work.",
+      period: "2018 to 2025",
+      role: "MSc and doctoral research, University of Nairobi",
+      summary: "Molecular cluster calculations in Gaussian across my graduate research. In my MSc I modelled pristine and doped TiO₂ clusters; in my PhD, cluster models of metal-halide perovskites were the main method of one thesis chapter, giving molecular-level electronic and optical properties to set beside the periodic plane-wave DFT used in the rest of the work.",
       approach: [
-        "Built finite cluster models of metal-halide perovskite units and of pristine and doped TiO₂.",
+        "Built finite cluster models of pristine and doped TiO₂ (MSc) and of metal-halide perovskite units (PhD).",
+        "Used the hybrid functionals B3LYP, PBE0 and CAM-B3LYP.",
         "Used effective-core-potential basis sets (LANL2DZ and the def2 family) for heavy atoms such as Sn, Pb, I and Ti, and Pople basis sets (6-31G(d) and the 6-311G family) for light atoms.",
         "Ran geometry optimisations followed by frequency calculations, accepting a structure only when no imaginary frequencies remained.",
         "Computed frontier orbitals and HOMO–LUMO gaps, TD-DFT absorption spectra, and binding and adsorption energies of dopants and adsorbates."
       ],
       outcomes: [
-        "Formed the main method of one thesis chapter.",
+        "Formed the main method of one chapter of my doctoral thesis.",
         "Linked cluster-level electronic and optical properties to the periodic DFT results of the thesis."
       ],
       skills: [
-        { name: "Gaussian", level: "Advanced" },
+        { name: "Gaussian", level: "Expert" },
         { name: "TD-DFT", level: "Advanced" },
         { name: "Effective core potentials", level: "Advanced" },
         { name: "Vibrational analysis", level: "Advanced" },
